@@ -1,0 +1,14 @@
+Aggregation over 40 sequences.
+Low SNR AUC  : 0.99054
+High SNR AUC : 0.99592
+Total AUC    : 0.98523
+mIoU (th=0.5): 0.50671
+Pd (th=0.5)  : 0.96433
+Fa (th=0.5)  : 4.40e-07
+------------------------------
+mIoU: 0.506714
+Pd: 0.964325
+Fa: 4.40e-07
+AUC_Total: 0.985235
+AUC_LowSNR: 0.990539
+AUC_HighSNR: 0.995916

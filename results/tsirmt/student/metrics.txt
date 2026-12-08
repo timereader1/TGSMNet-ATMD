@@ -1,0 +1,19 @@
+==================================================
+Weights File: student_TSIRMT.pth
+Aggregation over 60 sequences.
+Low SNR AUC  : 0.98269
+High SNR AUC : 0.99125
+Total AUC    : 0.98843
+mIoU (th=0.5): 0.64790
+Pd (th=0.5)  : 0.86951
+Fa (th=0.5)  : 4.65e-04
+------------------------------
+mIoU: 0.647904
+Pd: 0.869506
+Fa: 4.65e-04
+AUC_Total: 0.988430
+AUC_LowSNR: 0.982688
+AUC_HighSNR: 0.991254
+Total_Frames: 6000
+==================================================
+

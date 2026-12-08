@@ -1,0 +1,26 @@
+{
+  "runs": [
+    {
+      "align_size": 8,
+      "checkpoint_metadata": {
+        "epoch": 92
+      },
+      "dataset": "tsirmt",
+      "decay_factor": 0.98,
+      "metrics": {
+        "AUC_HighSNR": 0.9912535242105258,
+        "AUC_LowSNR": 0.9826878910923135,
+        "AUC_Total": 0.9884296793411853,
+        "Fa": 0.0004651555555555556,
+        "Pd": 0.8695062923523716,
+        "Total_Frames": 6000,
+        "mIoU": 0.6479039278681729
+      },
+      "student_base_c": 16,
+      "threshold": 0.5,
+      "weight_name": "student_TSIRMT.pth",
+      "weight_path": "weights/student_TSIRMT.pth",
+      "weight_sha256": "084d03047a448ac790eba750a22dcaacd80277435fde1726ca4eaa31addc0416"
+    }
+  ]
+}
