@@ -183,8 +183,8 @@ All reference outputs are stored under `results/<dataset>/{teacher,student}/`.
 
 | Model | IRSatVideo-LEO ($P_d$/$F_a$/AUC) | NUDT-MIRSDT-HiNo ($P_d$/$F_a$/AUC) | TSIRMT ($P_d$/$F_a$/AUC) | #Params (M) | GFLOPs | FPS |
 | --- | :---: | :---: | :---: | ---: | ---: | ---: |
-| **TGSMNet (Teacher)** | 96.43 / 0.04 / 98.52 | 64.34 / 1.09 / 95.49 | 91.37 / 34.25 / 98.94 | 1.001 | 3.00 | 445.04 |
-| **TGSMNet-S (Student)** | 94.25 / 0.16 / 98.68 | 63.04 / 1.75 / 95.07 | 86.95 / 46.52 / 98.84 | 0.266 | 0.73 | 468.95 |
+| **TGSMNet (Teacher)** | 96.43 / 0.04 / 98.52 | 64.34 / 1.09 / 95.49 | 91.37 / 34.25 / 98.94 | 1.001 | 3.00 | 50.21 |
+| **TGSMNet-S (Student)** | 94.25 / 0.16 / 98.68 | 63.04 / 1.75 / 95.07 | 86.95 / 46.52 / 98.84 | 0.266 | 0.73 | 347.85 |
 
 $P_d$ and AUC are reported in $10^{-2}$, and $F_a$ in $10^{-5}$.
 
